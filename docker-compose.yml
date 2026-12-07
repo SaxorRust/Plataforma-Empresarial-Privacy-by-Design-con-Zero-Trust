@@ -3,7 +3,7 @@ services:
   # 1. Base de Datos PostgreSQL (Aislada en data_net - sin puertos al exterior)
   # ----------------------------------------------------------------------------
   postgres:
-    image: postgres:16-alpine
+    image: postgres:19-alpine
     container_name: zt-postgres
     restart: unless-stopped
     environment:

@@ -5,7 +5,7 @@ pydantic-settings==2.16.3
 httpx==0.28.1
 psycopg[binary]==3.3.9
 argon2-cffi==25.1.0
-webauthn==3.0.1
+webauthn==3.1.0
 pyjwt==2.15.1
 reportlab==5.1.0
 pytest==9.2.0
